@@ -1,0 +1,51 @@
+project:
+  name: SmartBulls
+  client: SmartBulls
+  owner: deeppinara
+  sop_core_version: "1.0"
+  sop_repo_ref: "v1.0.0"
+
+modules:
+  architecture: arch-standard
+  state: state-bloc
+  navigation: nav-gorouter
+  release: release-manual
+  agents:
+    - agents-core
+  standards:
+    - coding-dart-flutter
+    - env-flavors-secrets
+    - logging-monitoring
+    - api-integration
+  docs:
+    - living-docs
+  process:
+    - refactoring-tech-debt
+
+toolchain:
+  flutter: "3.50.1"
+  dart: "3.14.0"
+  min_android_sdk: 24
+  min_ios: "14.0"
+  platforms: [android, ios]
+
+parameters:
+  architecture:
+    layers: [presentation, domain, data]
+  release:
+    flavors: [dev, staging, prod]
+    store_accounts_owned_by: client
+  docs:
+    external_tracker: none
+  process:
+    debt_capacity_percent: 20
+
+deviations:
+  - module: agents-core
+    rule: "Zero test case creation policy"
+    reason: "Test authoring reserved for human developers"
+    approved_by: "Mobile Lead"
+  - module: coding-dart-flutter
+    rule: "Icons via hugeicons AppIcons/AppIcon map (not Material Icons.*)"
+    reason: "SOP forbids Icons.*; Hugeicons stroke-rounded is the product icon set"
+    approved_by: "Mobile Lead"
