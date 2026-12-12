@@ -16,6 +16,8 @@
   <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20iOS-FF6F00?style=for-the-badge" alt="Platforms" />
 </p>
 
+> **NOTE: I BUILT THIS FOR DEMO PURPOSES ONLY. NO RECRUITER ASKED ME TO DO THIS. I DEVELOPED IT TO MIMIC FINTECH REALTIME UPDATES IN-APP AND TO SHOWCASE THAT EXPERIENCE.**
+
 An integrated retail financial learning and simulated multi-asset trading app
 for Indian traders and beginners. Paper-trade Equity, F&O and Crypto with
 virtual capital, complete structured courses and quizzes, compete in PracTests,
