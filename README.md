@@ -37,14 +37,29 @@ under live ticks.
 
 ## Showcase
 
-End-to-end walkthrough of home, markets, portfolio and learn — light shell with
-live mock quotes and floating nav.
+End-to-end walkthrough of home, markets, portfolio and learn — light and dark,
+live mock quotes, and floating nav.
 
 <p align="center">
   <img src="screenshots/smartbull.gif" alt="SmartBulls app showcase" width="360" />
 </p>
 
 [`screenshots/smartbull.gif`](screenshots/smartbull.gif)
+
+### Screenshots
+
+Frames pulled from the walkthrough GIF — light and dark side by side.
+
+| Scene | Light | Dark |
+|---|:---:|:---:|
+| Home | <img src="screenshots/home-light.png" width="180" alt="Home light"> | <img src="screenshots/home-dark.png" width="180" alt="Home dark"> |
+| Markets — Equity watchlist | <img src="screenshots/markets-equity-light.png" width="180" alt="Equity light"> | <img src="screenshots/markets-equity-dark.png" width="180" alt="Equity dark"> |
+| Markets — F&O | <img src="screenshots/markets-fno-light.png" width="180" alt="F&O light"> | <img src="screenshots/markets-fno-dark.png" width="180" alt="F&O dark"> |
+| Markets — Crypto | <img src="screenshots/markets-crypto-light.png" width="180" alt="Crypto light"> | <img src="screenshots/markets-crypto-dark.png" width="180" alt="Crypto dark"> |
+| Instant order sheet | <img src="screenshots/order-sheet-light.png" width="180" alt="Order sheet light"> | <img src="screenshots/order-sheet-dark.png" width="180" alt="Order sheet dark"> |
+| Portfolio | <img src="screenshots/portfolio-light.png" width="180" alt="Portfolio light"> | — |
+| Learn Hub | <img src="screenshots/learn-light.png" width="180" alt="Learn light"> | — |
+| Profile / appearance | <img src="screenshots/profile-light.png" width="180" alt="Profile light"> | <img src="screenshots/profile-dark.png" width="180" alt="Profile dark"> |
 
 ---
 
