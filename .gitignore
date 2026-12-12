@@ -54,3 +54,6 @@ app.*.map.json
 tool/.capture_*
 .tmp_*.png
 *.log
+
+# Local release APKs (upload via GitHub Releases, do not commit)
+/releases/*.apk
